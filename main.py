@@ -7,7 +7,7 @@ import os
 app = FastAPI(title="Speech-to-Text Service")
 
 # Runs on CPU using reduced memory. The model downloads the first time it starts.
-model = WhisperModel("base", device="cpu", compute_type="int8")
+model = WhisperModel("tiny", device="cpu", compute_type="int8")
 
 
 @app.get("/health")
