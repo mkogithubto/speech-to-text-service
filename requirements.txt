@@ -2,3 +2,4 @@ fastapi
 uvicorn
 faster-whisper
 python-multipart
+av>=14.0.0
